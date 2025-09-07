@@ -1,0 +1,60 @@
+09.07 13:24
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receita Natural - Emagreça com Saúde</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Hero -->
+  <section class="bg-green-600 text-white py-20 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      Emagreça com Saúde de Forma 100% Natural
+    </h1>
+    <p class="text-xl mb-6">
+      A receita natural que está transformando vidas. Resultados reais em semanas!
+    </p>
+    <p class="text-2xl font-bold mb-6">Apenas 249 MT</p>
+    <a href="SEU_LINK_DE_COMPRA" 
+       class="bg-white text-green-600 px-8 py-4 rounded-full font-bold shadow-lg hover:bg-gray-100 transition">
+      Quero minha Receita Agora!
+    </a>
+  </section>
+
+  <!-- Benefícios -->
+  <section class="py-16 px-6 max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-8">Por que funciona?</h2>
+    <ul class="space-y-4 text-lg text-gray-700">
+      <li>✅ Ingredientes 100% naturais e acessíveis</li>
+      <li>✅ Resultados visíveis em poucas semanas</li>
+      <li>✅ Fácil de preparar, cabe na sua rotina</li>
+      <li>✅ Sem efeitos colaterais, aprovado por quem já testou</li>
+    </ul>
+    <a href="SEU_LINK_DE_COMPRA" 
+       class="mt-10 inline-block bg-green-600 text-white px-8 py-4 rounded-full font-bold shadow-lg hover:bg-green-700 transition">
+      Comprar Agora por 249 MT
+    </a>
+  </section>
+
+  <!-- Garantia -->
+  <section class="bg-gray-100 py-16 text-center">
+    <h2 class="text-2xl font-bold mb-4">Satisfação Garantida</h2>
+    <p class="text-gray-700 max-w-xl mx-auto">
+      Se você não notar resultados em até 15 dias, devolvemos seu dinheiro sem complicação.
+    </p>
+  </section>
+
+  <!-- CTA final -->
+  <section class="bg-green-600 text-white py-20 text-center">
+    <h2 class="text-3xl font-bold mb-6">Pronto para começar sua transformação?</h2>
+    <a href="SEU_LINK_DE_COMPRA" 
+       class="bg-white text-green-600 px-8 py-4 rounded-full font-bold shadow-lg hover:bg-gray-100 transition">
+      Sim, Quero Emagrecer Agora!
+    </a>
+  </section>
+
+</body>
+</html>
